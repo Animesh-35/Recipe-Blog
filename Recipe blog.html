@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Recipe Blog</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f8f8f8;
+        }
+
+        header {
+            background: #ff7043;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 28px;
+        }
+
+        nav {
+            background: #ff5722;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            background: #e64a19;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        /* Recipe Card */
+        .recipe-card {
+            background: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            max-width: 600px;
+        }
+
+        .recipe-card img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .rating {
+            margin: 8px 0;
+        }
+
+        .star {
+            color: gold;
+            font-size: 22px;
+        }
+
+        /* Form */
+        .form-box {
+            background: white;
+            padding: 15px;
+            max-width: 600px;
+            border-radius: 5px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0;
+        }
+
+        button {
+            background: #ff5722;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #e64a19;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    🍲 Delicious Recipes Blog
+</header>
+
+<nav>
+    <a href="#recipes">Browse Recipes</a>
+    <a href="#submit">Submit Recipe</a>
+</nav>
+
+<!-- BROWSE RECIPES -->
+<section id="recipes">
+    <h2>Popular Recipes</h2>
+
+    <!-- Recipe 1 -->
+    <div class="recipe-card">
+        <img src="https://via.placeholder.com/600x300?text=Pasta+Recipe" alt="">
+        <h3>Creamy White Sauce Pasta</h3>
+
+        <p>
+            A delicious creamy pasta made with milk, cheese and butter.
+        </p>
+
+        <!-- Rating System (Static stars, simple for beginners) -->
+        <div class="rating">
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">☆</span>
+        </div>
+    </div>
+
+    <!-- Recipe 2 -->
+    <div class="recipe-card">
+        <img src="https://via.placeholder.com/600x300?text=Pizza+Recipe" alt="">
+        <h3>Homemade Veggie Pizza</h3>
+        <p>
+            Crispy base topped with cheese, capsicum, corn and olives.
+        </p>
+
+        <div class="rating">
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">☆</span>
+            <span class="star">☆</span>
+        </div>
+    </div>
+
+    <!-- Recipe 3 -->
+    <div class="recipe-card">
+        <img src="https://via.placeholder.com/600x300?text=Soup+Recipe" alt="">
+        <h3>Tomato Basil Soup</h3>
+        <p>
+            Hot and tasty soup made with fresh tomatoes, basil and spices.
+        </p>
+
+        <div class="rating">
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+        </div>
+    </div>
+</section>
+
+<!-- SUBMIT RECIPE FORM -->
+<section id="submit">
+    <h2>Submit Your Recipe</h2>
+
+    <div class="form-box">
+        <label>Recipe Name:</label>
+        <input type="text" placeholder="Enter recipe name">
+
+        <label>Ingredients:</label>
+        <textarea rows="4" placeholder="List your ingredients"></textarea>
+
+        <label>Steps:</label>
+        <textarea rows="5" placeholder="Write the method"></textarea>
+
+        <label>Your Name:</label>
+        <input type="text" placeholder="Your name">
+
+        <button>Submit Recipe</button>
+    </div>
+</section>
+
+<footer style="background:#333;color:white;text-align:center;padding:15px;margin-top:20px;">
+    © 2025 Delicious Recipes Blog
+</footer>
+
+</body>
+</html>
